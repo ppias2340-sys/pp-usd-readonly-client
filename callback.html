@@ -1,0 +1,9 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<title>PP Labs USD reader</title>
+<p>Returning to the local reader.</p>
+<script>
+  // The reader listens only on this machine. The authorization code is useless without its PKCE verifier.
+  location.replace("http://127.0.0.1:53682/callback" + location.search);
+</script>
