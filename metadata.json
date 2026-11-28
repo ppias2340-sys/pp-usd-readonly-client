@@ -1,0 +1,9 @@
+{
+  "client_id": "https://ppias2340-sys.github.io/pp-usd-readonly-client/metadata.json",
+  "client_name": "PP Labs USD read-only reader",
+  "redirect_uris": ["http://127.0.0.1:53682/callback", "https://ppias2340-sys.github.io/pp-usd-readonly-client/callback.html"],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none",
+  "scope": "organizations.read accounts.read transactions.read offline_access"
+}
